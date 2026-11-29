@@ -6,6 +6,10 @@
 
 Aldrich Wang · University of Macau · 2026-11-29
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24652235.svg)](https://doi.org/10.5281/zenodo.24652235)
+
+**Concept DOI**（始终指向最新版）：`10.5281/zenodo.24652235`　·　**Zenodo 记录**：https://zenodo.org/records/24652236
+
 ---
 
 ## 摘要

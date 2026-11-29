@@ -7,8 +7,9 @@ authors:
   - family-names: "Wang"
     given-names: "Aldrich"
     affiliation: "University of Macau"
-version: 1.0.1
+version: 1.0.2
 date-released: "2026-11-29"
+doi: "10.5281/zenodo.24652235"
 url: "https://github.com/aldrichwang0523/network-fair-lottery"
 repository-code: "https://github.com/aldrichwang0523/network-fair-lottery"
 license: MIT
@@ -20,3 +21,7 @@ keywords:
   - Pareto efficiency
   - computational complexity
   - Lean 4
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24652235"
+    description: "Concept DOI - always resolves to the latest version"
