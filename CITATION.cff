@@ -7,7 +7,7 @@ authors:
   - family-names: "Wang"
     given-names: "Aldrich"
     affiliation: "University of Macau"
-version: 1.0.2
+version: 1.1.0
 date-released: "2026-11-29"
 doi: "10.5281/zenodo.24652235"
 url: "https://github.com/aldrichwang0523/network-fair-lottery"
