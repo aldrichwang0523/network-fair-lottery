@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Fair Lotteries in Networks and Global Efficiency"
+abstract: "Existence of two-state fair lotteries on edge-homogeneous graphs, the institutional cost of edgewise fairness on cycles, and the computational complexity of the associated welfare optimization. Includes a complete Lean 4 formalization and Python verification scripts."
+authors:
+  - family-names: "Wang"
+    given-names: "Aldrich"
+    affiliation: "University of Macau"
+version: 1.0.0
+date-released: "2026-11-29"
+url: "https://github.com/aldrichwang0523/network-fair-lottery"
+repository-code: "https://github.com/aldrichwang0523/network-fair-lottery"
+license: MIT
+keywords:
+  - fair division
+  - lottery
+  - EFX
+  - envy-free
+  - Pareto efficiency
+  - computational complexity
+  - Lean 4
