@@ -25,6 +25,7 @@ Aldrich Wang · University of Macau · 2026-11-29
 
 | 文件 | 说明 |
 | --- | --- |
+| `Fair_Lotteries_Global_Efficiency_EN.pdf` | 英文稿（14 页，v1.1.0 新增） |
 | `网络中的公平抽签与全局效率.pdf` | 论文正文（排版稿） |
 | `网络中的公平抽签与全局效率.md` | 论文正文（Markdown 源） |
 | `Forest.lean` | 两人存在定理与割点拼接 |

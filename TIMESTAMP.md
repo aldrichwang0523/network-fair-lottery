@@ -35,8 +35,23 @@ except the first.
    The release creation time is stamped by GitHub's servers, not by the author.
 
 4. **Zenodo archive.** Concept DOI `10.5281/zenodo.24652235`; the version DOI for this release is
-   displayed on the Zenodo record page. Zenodo stamps the deposit server-side and registers the DOI
-   with DataCite, which publishes a registered publication date.
+   `10.5281/zenodo.24655104` (record: `https://zenodo.org/records/24655104`). Zenodo stamps the
+   deposit server-side and registers the DOI with DataCite, which publishes a registered publication
+   date.
+
+## Recorded anchors for this version
+
+| Anchor | Value |
+| --- | --- |
+| Commit | `d8db56a` — 2026-11-29T15:26:50Z |
+| Tag | `v1.1.0` |
+| GitHub release published | 2026-11-29T15:27:11Z |
+| Zenodo deposit created | 2026-11-29T15:27:16Z |
+| Zenodo version DOI | `10.5281/zenodo.24655104` |
+| Zenodo concept DOI | `10.5281/zenodo.24652235` |
+
+The archived copy was downloaded back from Zenodo and checked: 424,605 bytes, SHA-256
+`3028a8f9…f55a`, identical to the local file.
 
 Anchors 3 and 4 are third-party timestamps. They cannot be produced retroactively by the author, and
 they must necessarily fall at or after the commit time, so together they bracket the modification
